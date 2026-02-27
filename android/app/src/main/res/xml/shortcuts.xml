@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="shortcut_simulasi"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_simulasi_short"
+        android:shortcutLongLabel="@string/shortcut_simulasi_long"
+        android:icon="@mipmap/ic_launcher">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetClass=".MainActivity"/>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="shortcut_kuis"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_kuis_short"
+        android:shortcutLongLabel="@string/shortcut_kuis_long"
+        android:icon="@mipmap/ic_launcher">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetClass=".MainActivity"/>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="shortcut_materi"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_materi_short"
+        android:shortcutLongLabel="@string/shortcut_materi_long"
+        android:icon="@mipmap/ic_launcher">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetClass=".MainActivity"/>
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LabMedIn</string>
+
+    <!-- Static Shortcuts Labels -->
+    <string name="shortcut_simulasi_short">Simulasi Lab</string>
+    <string name="shortcut_simulasi_long">Buka Simulasi Hemometer</string>
+
+    <string name="shortcut_kuis_short">Kuis &amp; Tugas</string>
+    <string name="shortcut_kuis_long">Buka Kuis dan Tugas</string>
+
+    <string name="shortcut_materi_short">Materi Umum</string>
+    <string name="shortcut_materi_long">Buka Materi Umum</string>
+</resources>
